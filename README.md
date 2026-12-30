@@ -1,6 +1,6 @@
 # Quant
 
-## 양자화(Quantization) 학습 프로젝트
+## 양자화(Quantization) 프로젝트
 
 PyTorch로 모델 경량화(양자화)를 단계적으로 학습하고 실험하는 프로젝트. 최종 목표는 **NVIDIA Jetson + TensorRT** 배포이며, 현재는 그 전 단계로 PyTorch 자체 양자화 API를 이용해 개념과 효과를 직접 확인하고 있다.
 
